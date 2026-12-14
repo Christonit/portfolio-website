@@ -154,7 +154,7 @@ const ariaLabel = computed(() => {
         <img
           v-if="showPreview"
           :ref="syncPreviewEl"
-          :src="project.image"
+          :src="project.cardImage || project.image"
           alt=""
           class="absolute inset-0 z-0 h-full w-full object-fill"
           loading="lazy"

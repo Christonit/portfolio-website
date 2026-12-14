@@ -202,16 +202,75 @@
     }
   ],
   "settings": {
-    "_updatedAt": "2026-11-18T03:48:18Z",
+    "_updatedAt": "2026-12-14T18:43:17Z",
     "displayName": "CHRISTOPHER SANTANA",
     "employerLabel": "@STOCKSTOTRADE",
     "employerUrl": "https://stockstotrade.com/",
     "featuredProjects": [
       {
+        "_id": "project-stt-ts-design-engineering",
+        "_type": "project",
+        "_updatedAt": "2026-12-14T18:45:13Z",
+        "cardDescription": "Product engineering that absorbed design engineering: I design and build every new feature, standardized our color tokens, shipped the dark theme, and version-controlled the design workflow.",
+        "cardImageUrl": "/images/stt-ts-design-engineering-card.webp",
+        "category": "Fintech",
+        "dossier": [
+          "At StocksToTrade my role has grown into product engineering. I spend a good part of my time digging into data and user research to find features that bring real value to the business. Beyond the traditional full-stack work, I've also absorbed design engineering, so for every new feature on StocksToTrade and TimothySykes.com I design the interface and build it myself.",
+          "I have also been proactive about improving how we design. There was no standard process for design engineering or for sharing UI assets, so I normalized our color tokens and connected Figma, the design tokens and our Claude canvases through one version-controlled repo that every front end can pull from. That groundwork unblocked the dark theme, a feature that had sat on the backlog for more than a year.",
+          "On the product side, I saw a market opportunity in an AI chatbot that recommends our products in context, then designed and built AI Scout. I also structure components and tokens so LLM coding agents reuse them, which keeps AI-built pages on-brand."
+        ],
+        "externalUrl": null,
+        "icon": "palette",
+        "imageAlt": "StocksToTrade UI wall: Markets, quote page and AI Scout components from the shared design system, tilted across a light canvas.",
+        "imageHeight": 1080,
+        "imageTone": "light",
+        "imageUrl": "/images/stt-ts-design-engineering.webp",
+        "imageWidth": 1920,
+        "link": "https://stockstotrade.com/",
+        "links": null,
+        "metric": {
+          "_type": "projectMetric",
+          "label": "Components in the shared system",
+          "progress": 100,
+          "value": "126"
+        },
+        "name": "StocksToTrade & Timothy Sykes Design Engineering",
+        "role": "Design Engineer",
+        "slug": "stt-ts-design-engineering",
+        "sortOrder": 0,
+        "tags": [
+          "Design Systems",
+          "Design Tokens",
+          "Figma",
+          "Generative AI",
+          "Dark Theme"
+        ],
+        "tasks": [
+          "Standardized color tokens into primitive, semantic, and feature layers",
+          "Built a design workflow syncing Figma, tokens, and Claude canvases",
+          "Version-controlled UI assets, ready for every front end to pull",
+          "Shipped the dark theme after a year on the backlog",
+          "Found a product-recommendation opportunity and designed the AI Scout chatbot",
+          "Redesigned the quote pages and designed the Markets hub",
+          "Optimized the codebase so LLMs reuse components and tokens"
+        ],
+        "tech": [
+          "React",
+          "Vue",
+          "Next.js",
+          "UI/UX",
+          "Claude",
+          "Figma"
+        ],
+        "title": null,
+        "videoUrl": "/videos/stt-ts-design-engineering.webm"
+      },
+      {
         "_id": "project-canopy-super-app",
         "_type": "project",
-        "_updatedAt": "2026-09-10T05:31:30Z",
+        "_updatedAt": "2026-12-14T18:43:16Z",
         "cardDescription": "Founding Frontend Engineer for Canopy Network — zero-to-one architecture for a Web3 super app that held 25K+ concurrent users at testnet launch.",
+        "cardImageUrl": null,
         "category": "Web3",
         "dossier": [
           "I joined Canopy Network as Founding Frontend Engineer and owned the end-to-end frontend for a decentralized L1 that lets teams launch nested chains with their own business logic and tokenomics. I designed and shipped the launchpad's user flow, DEX, and chain explorer. The testnet launched with more than 25,000 concurrent users in the first week, and that architecture is still the foundation of the app.",
@@ -236,7 +295,7 @@
         "name": "Canopy Super App",
         "role": "Founding Frontend Engineer",
         "slug": "canopy-super-app",
-        "sortOrder": 0,
+        "sortOrder": 1,
         "tags": [
           "Frontend architecture",
           "Web3",
@@ -261,8 +320,9 @@
       {
         "_id": "project-stockstotrade",
         "_type": "project",
-        "_updatedAt": "2026-11-18T02:49:28Z",
+        "_updatedAt": "2026-12-14T18:43:16Z",
         "cardDescription": "Lead Full-Stack Engineer for StocksToTrade — generative AI market assistants, RAG pipelines, and systems architecture for a platform serving 1M+ monthly users.",
+        "cardImageUrl": null,
         "category": "Fintech",
         "dossier": [
           "I own product, engineering, design, and technical SEO for StocksToTrade, the company's trading-education and market-data platform serving around 1M unique monthly users. That includes architecture for resilient systems, headless publishing, and production generative-AI work: market assistants that combine generative UI, retrieval-augmented generation (RAG), evaluation pipelines, and server-rendered data visualizations.",
@@ -287,7 +347,7 @@
         "name": "StocksToTrade",
         "role": "Lead Full-Stack Engineer",
         "slug": "stockstotrade",
-        "sortOrder": 1,
+        "sortOrder": 2,
         "tags": [
           "Nuxt",
           "Generative AI",
@@ -317,8 +377,9 @@
       {
         "_id": "project-headless-wordpress-architect",
         "_type": "project",
-        "_updatedAt": "2026-09-10T05:58:10Z",
+        "_updatedAt": "2026-12-14T18:41:10Z",
         "cardDescription": "I authored an open-source AI skill that encodes how I design, develop, maintain and take decisions related for high-traffic websites  and  platforms that leverage WordPress as a Headless CMS.",
+        "cardImageUrl": null,
         "category": "Web",
         "dossier": [
           "I created this skill to share the ideas I have used over the years both pre and post AI on how to create applications that can scale under heavy traffic leveraging Wordpress as a Headless CMS.",
@@ -338,7 +399,7 @@
         "name": "Headless WordPress Architect AI Skill ",
         "role": "Author",
         "slug": "headless-wordpress-architect",
-        "sortOrder": 2,
+        "sortOrder": 3,
         "tags": [
           "AI Skill",
           "WordPress",
@@ -366,8 +427,9 @@
       {
         "_id": "project-timothy-sykes",
         "_type": "project",
-        "_updatedAt": "2026-09-10T05:58:10Z",
+        "_updatedAt": "2026-12-14T18:41:10Z",
         "cardDescription": "Lead Full-Stack Engineer for TimothySykes.com — Frontend Architecture and Systems Development for  website serving more than 1M+ monthly users.",
+        "cardImageUrl": null,
         "category": "Web",
         "dossier": [
           "I own the frontend and web services for StocksToTrade, the company's trading-education and market-data platform — charting, scanners, watchlists, webinars, and news. The platform reliably serves around 1M unique monthly users, with hundreds of active users on the site at any given minute.",
@@ -392,7 +454,7 @@
         "name": "Timothy Sykes",
         "role": "Lead Full-Stack Engineer",
         "slug": "timothy-sykes",
-        "sortOrder": 3,
+        "sortOrder": 4,
         "tags": [
           "Nuxt",
           "WordPress",
@@ -419,8 +481,9 @@
       {
         "_id": "project-pulseara",
         "_type": "project",
-        "_updatedAt": "2026-09-10T05:58:10Z",
+        "_updatedAt": "2026-12-14T18:41:10Z",
         "cardDescription": "Frontend Engineer (Contract) for Pulseara — clinical EHR frontend for patient histories, prescriptions, and consultations. Made with  Electron, React and GraphQL.",
+        "cardImageUrl": null,
         "category": "Healthcare",
         "dossier": [
           "Collaborated as a Frontend Engineer. Pulseara is an electronic health record platform for  the Dominican Republic. I owned the clinical frontend: the screens doctors use to manage patient histories, prescriptions, consultations, and waitlists, plus the  history-tracking flows for both doctors and patients.",
@@ -439,7 +502,7 @@
         "name": "Pulseara",
         "role": "Frontend Engineer (Contract)",
         "slug": "pulseara",
-        "sortOrder": 4,
+        "sortOrder": 5,
         "tags": [
           "React",
           "GraphQL",
@@ -544,6 +607,16 @@
       "_updatedAt": "2026-11-18T03:01:13Z",
       "iconUrl": "/images/css.svg",
       "name": "CSS / TAILWIND"
+    },
+    {
+      "_updatedAt": "2026-12-14T18:45:47Z",
+      "iconUrl": null,
+      "name": "CLAUDE"
+    },
+    {
+      "_updatedAt": "2026-12-14T18:45:47Z",
+      "iconUrl": null,
+      "name": "MCP"
     }
   ],
   "testimonials": [
@@ -578,10 +651,69 @@
   ],
   "works": [
     {
+      "_id": "project-stt-ts-design-engineering",
+      "_type": "project",
+      "_updatedAt": "2026-12-14T18:45:13Z",
+      "cardDescription": "Product engineering that absorbed design engineering: I design and build every new feature, standardized our color tokens, shipped the dark theme, and version-controlled the design workflow.",
+      "cardImageUrl": "/images/stt-ts-design-engineering-card.webp",
+      "category": "Fintech",
+      "dossier": [
+        "At StocksToTrade my role has grown into product engineering. I spend a good part of my time digging into data and user research to find features that bring real value to the business. Beyond the traditional full-stack work, I've also absorbed design engineering, so for every new feature on StocksToTrade and TimothySykes.com I design the interface and build it myself.",
+        "I have also been proactive about improving how we design. There was no standard process for design engineering or for sharing UI assets, so I normalized our color tokens and connected Figma, the design tokens and our Claude canvases through one version-controlled repo that every front end can pull from. That groundwork unblocked the dark theme, a feature that had sat on the backlog for more than a year.",
+        "On the product side, I saw a market opportunity in an AI chatbot that recommends our products in context, then designed and built AI Scout. I also structure components and tokens so LLM coding agents reuse them, which keeps AI-built pages on-brand."
+      ],
+      "externalUrl": null,
+      "icon": "palette",
+      "imageAlt": "StocksToTrade UI wall: Markets, quote page and AI Scout components from the shared design system, tilted across a light canvas.",
+      "imageHeight": 1080,
+      "imageTone": "light",
+      "imageUrl": "/images/stt-ts-design-engineering.webp",
+      "imageWidth": 1920,
+      "link": "https://stockstotrade.com/",
+      "links": null,
+      "metric": {
+        "_type": "projectMetric",
+        "label": "Components in the shared system",
+        "progress": 100,
+        "value": "126"
+      },
+      "name": "StocksToTrade & Timothy Sykes Design Engineering",
+      "role": "Design Engineer",
+      "slug": "stt-ts-design-engineering",
+      "sortOrder": 0,
+      "tags": [
+        "Design Systems",
+        "Design Tokens",
+        "Figma",
+        "Generative AI",
+        "Dark Theme"
+      ],
+      "tasks": [
+        "Standardized color tokens into primitive, semantic, and feature layers",
+        "Built a design workflow syncing Figma, tokens, and Claude canvases",
+        "Version-controlled UI assets, ready for every front end to pull",
+        "Shipped the dark theme after a year on the backlog",
+        "Found a product-recommendation opportunity and designed the AI Scout chatbot",
+        "Redesigned the quote pages and designed the Markets hub",
+        "Optimized the codebase so LLMs reuse components and tokens"
+      ],
+      "tech": [
+        "React",
+        "Vue",
+        "Next.js",
+        "UI/UX",
+        "Claude",
+        "Figma"
+      ],
+      "title": null,
+      "videoUrl": "/videos/stt-ts-design-engineering.webm"
+    },
+    {
       "_id": "project-canopy-super-app",
       "_type": "project",
-      "_updatedAt": "2026-09-10T05:31:30Z",
+      "_updatedAt": "2026-12-14T18:43:16Z",
       "cardDescription": "Founding Frontend Engineer for Canopy Network — zero-to-one architecture for a Web3 super app that held 25K+ concurrent users at testnet launch.",
+      "cardImageUrl": null,
       "category": "Web3",
       "dossier": [
         "I joined Canopy Network as Founding Frontend Engineer and owned the end-to-end frontend for a decentralized L1 that lets teams launch nested chains with their own business logic and tokenomics. I designed and shipped the launchpad's user flow, DEX, and chain explorer. The testnet launched with more than 25,000 concurrent users in the first week, and that architecture is still the foundation of the app.",
@@ -606,7 +738,7 @@
       "name": "Canopy Super App",
       "role": "Founding Frontend Engineer",
       "slug": "canopy-super-app",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "tags": [
         "Frontend architecture",
         "Web3",
@@ -631,8 +763,9 @@
     {
       "_id": "project-stockstotrade",
       "_type": "project",
-      "_updatedAt": "2026-11-18T02:49:28Z",
+      "_updatedAt": "2026-12-14T18:43:16Z",
       "cardDescription": "Lead Full-Stack Engineer for StocksToTrade — generative AI market assistants, RAG pipelines, and systems architecture for a platform serving 1M+ monthly users.",
+      "cardImageUrl": null,
       "category": "Fintech",
       "dossier": [
         "I own product, engineering, design, and technical SEO for StocksToTrade, the company's trading-education and market-data platform serving around 1M unique monthly users. That includes architecture for resilient systems, headless publishing, and production generative-AI work: market assistants that combine generative UI, retrieval-augmented generation (RAG), evaluation pipelines, and server-rendered data visualizations.",
@@ -657,7 +790,7 @@
       "name": "StocksToTrade",
       "role": "Lead Full-Stack Engineer",
       "slug": "stockstotrade",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "tags": [
         "Nuxt",
         "Generative AI",
@@ -687,8 +820,9 @@
     {
       "_id": "project-headless-wordpress-architect",
       "_type": "project",
-      "_updatedAt": "2026-09-10T05:58:10Z",
+      "_updatedAt": "2026-12-14T18:41:10Z",
       "cardDescription": "I authored an open-source AI skill that encodes how I design, develop, maintain and take decisions related for high-traffic websites  and  platforms that leverage WordPress as a Headless CMS.",
+      "cardImageUrl": null,
       "category": "Web",
       "dossier": [
         "I created this skill to share the ideas I have used over the years both pre and post AI on how to create applications that can scale under heavy traffic leveraging Wordpress as a Headless CMS.",
@@ -708,7 +842,7 @@
       "name": "Headless WordPress Architect AI Skill ",
       "role": "Author",
       "slug": "headless-wordpress-architect",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "tags": [
         "AI Skill",
         "WordPress",
@@ -736,8 +870,9 @@
     {
       "_id": "project-timothy-sykes",
       "_type": "project",
-      "_updatedAt": "2026-09-10T05:58:10Z",
+      "_updatedAt": "2026-12-14T18:41:10Z",
       "cardDescription": "Lead Full-Stack Engineer for TimothySykes.com — Frontend Architecture and Systems Development for  website serving more than 1M+ monthly users.",
+      "cardImageUrl": null,
       "category": "Web",
       "dossier": [
         "I own the frontend and web services for StocksToTrade, the company's trading-education and market-data platform — charting, scanners, watchlists, webinars, and news. The platform reliably serves around 1M unique monthly users, with hundreds of active users on the site at any given minute.",
@@ -762,7 +897,7 @@
       "name": "Timothy Sykes",
       "role": "Lead Full-Stack Engineer",
       "slug": "timothy-sykes",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "tags": [
         "Nuxt",
         "WordPress",
@@ -787,58 +922,11 @@
       "videoUrl": "/videos/timothy-sykes-demo.webm"
     },
     {
-      "_id": "project-pulseara",
-      "_type": "project",
-      "_updatedAt": "2026-09-10T05:58:10Z",
-      "cardDescription": "Frontend Engineer (Contract) for Pulseara — clinical EHR frontend for patient histories, prescriptions, and consultations. Made with  Electron, React and GraphQL.",
-      "category": "Healthcare",
-      "dossier": [
-        "Collaborated as a Frontend Engineer. Pulseara is an electronic health record platform for  the Dominican Republic. I owned the clinical frontend: the screens doctors use to manage patient histories, prescriptions, consultations, and waitlists, plus the  history-tracking flows for both doctors and patients.",
-        "My involement was first helping with the development of features for it's Electron desktop app to later transition into porting the webapp to a responsive web app using React and GraphQL, keeping the same clinical workflows."
-      ],
-      "externalUrl": null,
-      "icon": "deployed_code",
-      "imageAlt": "Pulseara: patient summary in a Spanish-language EHR, with vitals, consultations, and an AI diagnosis tab.",
-      "imageHeight": 540,
-      "imageTone": "light",
-      "imageUrl": "/images/pulseara-image.webp",
-      "imageWidth": 960,
-      "link": null,
-      "links": null,
-      "metric": null,
-      "name": "Pulseara",
-      "role": "Frontend Engineer (Contract)",
-      "slug": "pulseara",
-      "sortOrder": 4,
-      "tags": [
-        "React",
-        "GraphQL",
-        "Electron",
-        "AI",
-        "AWS"
-      ],
-      "tasks": [
-        "Clinical frontend for histories, prescriptions, consultations, and waitlists",
-        "History-tracking for doctors and patients",
-        "Responsive design implementation",
-        "Maintained the Electron offline desktop app",
-        "Led the desktop-to-web port on React and GraphQL"
-      ],
-      "tech": [
-        "React",
-        "GraphQL",
-        "Electron",
-        "AI",
-        "AWS"
-      ],
-      "title": null,
-      "videoUrl": "/videos/pulseara.mp4"
-    },
-    {
       "_id": "article-content-automation-ai",
       "_type": "article",
       "_updatedAt": "2026-09-10T05:31:30Z",
       "cardDescription": "How I automated featured images for a Nuxt + headless WordPress publisher — Lambda, Canvas, and OpenAI instead of a daily CMS chore.",
+      "cardImageUrl": null,
       "category": null,
       "dossier": [
         "I was building a Nuxt SSG on headless WordPress for a tech publisher that had already moved article drafting onto AI. The remaining bottleneck was me: every post still needed a featured image, and I was updating them by hand every day.",
@@ -886,10 +974,60 @@
       "videoUrl": null
     },
     {
+      "_id": "project-pulseara",
+      "_type": "project",
+      "_updatedAt": "2026-12-14T18:41:10Z",
+      "cardDescription": "Frontend Engineer (Contract) for Pulseara — clinical EHR frontend for patient histories, prescriptions, and consultations. Made with  Electron, React and GraphQL.",
+      "cardImageUrl": null,
+      "category": "Healthcare",
+      "dossier": [
+        "Collaborated as a Frontend Engineer. Pulseara is an electronic health record platform for  the Dominican Republic. I owned the clinical frontend: the screens doctors use to manage patient histories, prescriptions, consultations, and waitlists, plus the  history-tracking flows for both doctors and patients.",
+        "My involement was first helping with the development of features for it's Electron desktop app to later transition into porting the webapp to a responsive web app using React and GraphQL, keeping the same clinical workflows."
+      ],
+      "externalUrl": null,
+      "icon": "deployed_code",
+      "imageAlt": "Pulseara: patient summary in a Spanish-language EHR, with vitals, consultations, and an AI diagnosis tab.",
+      "imageHeight": 540,
+      "imageTone": "light",
+      "imageUrl": "/images/pulseara-image.webp",
+      "imageWidth": 960,
+      "link": null,
+      "links": null,
+      "metric": null,
+      "name": "Pulseara",
+      "role": "Frontend Engineer (Contract)",
+      "slug": "pulseara",
+      "sortOrder": 5,
+      "tags": [
+        "React",
+        "GraphQL",
+        "Electron",
+        "AI",
+        "AWS"
+      ],
+      "tasks": [
+        "Clinical frontend for histories, prescriptions, consultations, and waitlists",
+        "History-tracking for doctors and patients",
+        "Responsive design implementation",
+        "Maintained the Electron offline desktop app",
+        "Led the desktop-to-web port on React and GraphQL"
+      ],
+      "tech": [
+        "React",
+        "GraphQL",
+        "Electron",
+        "AI",
+        "AWS"
+      ],
+      "title": null,
+      "videoUrl": "/videos/pulseara.mp4"
+    },
+    {
       "_id": "article-website-performance",
       "_type": "article",
       "_updatedAt": "2026-09-10T05:31:30Z",
       "cardDescription": "After a Nuxt redesign, I cut post-navigation load time 45% — preconnect, deferred embeds, and REST instead of GraphQL for above-the-fold post data.",
+      "cardImageUrl": null,
       "category": null,
       "dossier": [
         "After a two-month Nuxt redesign went live, Lighthouse and Core Web Vitals flagged FCP and Total Blocking Time on post navigation. I traced it to GraphQL on flagship pages, request waterfalls, and iframes that could not defer.",

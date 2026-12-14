@@ -20,6 +20,7 @@ type SanityWork = {
   link?: string | null;
   externalUrl?: string | null;
   imageUrl?: string | null;
+  cardImageUrl?: string | null;
   imageAlt?: string | null;
   imageWidth?: number | null;
   imageHeight?: number | null;
@@ -200,6 +201,7 @@ export function mapWork(doc: SanityWork | null | undefined): ProjectPreview | nu
     tags: joinTags(doc.tags),
     link: (article ? doc.externalUrl : doc.link) ?? undefined,
     image: doc.imageUrl ?? undefined,
+    cardImage: doc.cardImageUrl ?? doc.imageUrl ?? undefined,
     imageAlt: doc.imageAlt ?? undefined,
     imageWidth: doc.imageWidth ?? undefined,
     imageHeight: doc.imageHeight ?? undefined,

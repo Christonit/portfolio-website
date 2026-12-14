@@ -60,6 +60,11 @@ export const project = defineType({
       description: 'Existing public path while stills live in the repo, e.g. /images/canopy-image.webp',
     }),
     defineField({
+      name: 'cardImageUrl',
+      type: 'string',
+      description: 'Optional still for the cards on the homepage and projects page. Falls back to imageUrl; imageUrl stays the video poster.',
+    }),
+    defineField({
       name: 'imageAlt',
       type: 'string',
     }),

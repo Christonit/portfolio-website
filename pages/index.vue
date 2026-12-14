@@ -171,7 +171,7 @@ onUnmounted(() => window.removeEventListener("keydown", onKeydown));
               <div class="dossier-card__image">
                 <img
                   v-if="project.image"
-                  :src="project.image"
+                  :src="project.cardImage || project.image"
                   :alt="projectMediaAlt(project)"
                   loading="lazy"
                   decoding="async"
