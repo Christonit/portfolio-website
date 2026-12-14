@@ -34,6 +34,7 @@ export const PORTFOLIO_QUERY = defineQuery(`{
       dossier,
       "tech": tech[]->name,
       links[]{label, url},
+      screens[]{url, alt, caption, width, height},
       metric,
       sortOrder
     }
@@ -89,6 +90,7 @@ export const PORTFOLIO_QUERY = defineQuery(`{
     dossier,
     "tech": tech[]->name,
     links[]{label, url},
+    screens[]{url, alt, caption, width, height},
     metric,
     sortOrder
   },

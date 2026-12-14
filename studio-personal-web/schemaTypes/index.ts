@@ -9,6 +9,7 @@ import {awardEntry} from './objects/award-entry'
 import {educationEntry} from './objects/education-entry'
 import {experienceRole} from './objects/experience-role'
 import {projectLink} from './objects/project-link'
+import {projectScreen} from './objects/project-screen'
 import {projectMetric} from './objects/project-metric'
 
 export const schemaTypes = [
@@ -21,6 +22,7 @@ export const schemaTypes = [
   experienceOrg,
   projectMetric,
   projectLink,
+  projectScreen,
   educationEntry,
   awardEntry,
   experienceRole,

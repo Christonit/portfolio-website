@@ -18,6 +18,14 @@ export interface ProjectLink {
   url: string;
 }
 
+export interface ProjectScreen {
+  url: string;
+  alt: string;
+  caption?: string;
+  width?: number;
+  height?: number;
+}
+
 export interface ProjectPreview {
   name: string;
   slug: string;
@@ -37,6 +45,8 @@ export interface ProjectPreview {
   description?: string;
   dossier?: string[];
   links?: ProjectLink[];
+  screens?: ProjectScreen[];
+  cardImage?: string;
   icon?: string;
   metric?: ProjectMetric;
 }

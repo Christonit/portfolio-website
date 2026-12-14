@@ -447,12 +447,25 @@ onBeforeUnmount(() => {
             </section>
           </div>
         </div>
+
+        <ProjectScreens
+          v-if="project.screens?.length"
+          class="project-dossier-screens"
+          :screens="project.screens"
+          :name="project.name"
+        />
       </div>
     </section>
   </div>
 </template>
 
 <style scoped>
+.project-dossier-screens {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 .project-dossier-panel {
   background-color: var(--color-panel);
   background-image:

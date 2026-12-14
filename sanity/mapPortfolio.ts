@@ -1,6 +1,6 @@
 import type { FeaturedSkill } from "~/components/StackIndex.vue";
 import type { ExperienceOrg } from "~/components/ExperienceTimeline.vue";
-import type { ProjectLink, ProjectPreview } from "~/components/ProjectTooltip.vue";
+import type { ProjectLink, ProjectPreview, ProjectScreen } from "~/components/ProjectTooltip.vue";
 
 type PortableSpan = { text?: string | null };
 type PortableBlock = {
@@ -35,6 +35,13 @@ type SanityWork = {
   links?: ({
     label?: string | null;
     url?: string | null;
+  } | null)[] | null;
+  screens?: ({
+    url?: string | null;
+    alt?: string | null;
+    caption?: string | null;
+    width?: number | null;
+    height?: number | null;
   } | null)[] | null;
   metric?: {
     label?: string | null;
@@ -187,6 +194,24 @@ function mapLinks(links: SanityWork["links"]): ProjectLink[] {
   });
 }
 
+/** A screen with no path has nothing to show; alt falls back to its caption. */
+function mapScreens(screens: SanityWork["screens"]): ProjectScreen[] {
+  return (screens ?? []).flatMap((screen) => {
+    const url = screen?.url?.trim();
+    if (!url) return [];
+    const caption = screen?.caption?.trim() || undefined;
+    return [
+      {
+        url,
+        alt: screen?.alt?.trim() || caption || "Project screen",
+        caption,
+        width: screen?.width ?? undefined,
+        height: screen?.height ?? undefined,
+      },
+    ];
+  });
+}
+
 export function mapWork(doc: SanityWork | null | undefined): ProjectPreview | null {
   if (!doc?.slug) return null;
   const article = doc._type === "article";
@@ -213,6 +238,7 @@ export function mapWork(doc: SanityWork | null | undefined): ProjectPreview | nu
     tech: (doc.tech ?? []).filter((item): item is string => Boolean(item)),
     dossier: doc.dossier ?? undefined,
     links: mapLinks(doc.links),
+    screens: mapScreens(doc.screens),
     metric: doc.metric
       ? {
           label: doc.metric.label ?? "",

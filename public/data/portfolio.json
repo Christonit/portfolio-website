@@ -210,7 +210,7 @@
       {
         "_id": "project-stt-ts-design-engineering",
         "_type": "project",
-        "_updatedAt": "2026-12-14T18:45:13Z",
+        "_updatedAt": "2026-12-14T18:57:46Z",
         "cardDescription": "Product engineering that absorbed design engineering: I design and build every new feature, standardized our color tokens, shipped the dark theme, and version-controlled the design workflow.",
         "cardImageUrl": "/images/stt-ts-design-engineering-card.webp",
         "category": "Fintech",
@@ -236,14 +236,43 @@
         },
         "name": "StocksToTrade & Timothy Sykes Design Engineering",
         "role": "Design Engineer",
+        "screens": [
+          {
+            "alt": "Markets hub mockup: index strip, market pulse, sector performance, breadth, movers, rare moves and earnings.",
+            "caption": "Markets hub",
+            "height": 1042,
+            "url": "/images/stt-ts-design-engineering-markets.webp",
+            "width": 2000
+          },
+          {
+            "alt": "AI Scout mockup in the dark theme: welcome prompts, answer cards, relative performance and impact indicators.",
+            "caption": "AI Scout, dark theme",
+            "height": 1042,
+            "url": "/images/stt-ts-design-engineering-ai-scout.webp",
+            "width": 2000
+          },
+          {
+            "alt": "NVDA quote page mockup: key stats, chart, analyst ratings, peers and trader perspective.",
+            "caption": "Quote page",
+            "height": 1042,
+            "url": "/images/stt-ts-design-engineering-quote.webp",
+            "width": 2000
+          },
+          {
+            "alt": "Design tokens sheet: Open Sauce Sans type scale, brand and slate colors, market semantics, light and dark surfaces, radius and spacing.",
+            "caption": "Design tokens",
+            "height": 1042,
+            "url": "/images/stt-ts-design-engineering-design-tokens.webp",
+            "width": 2000
+          }
+        ],
         "slug": "stt-ts-design-engineering",
         "sortOrder": 0,
         "tags": [
           "Design Systems",
-          "Design Tokens",
           "Figma",
           "Generative AI",
-          "Dark Theme"
+          "Claude"
         ],
         "tasks": [
           "Standardized color tokens into primitive, semantic, and feature layers",
@@ -294,6 +323,7 @@
         },
         "name": "Canopy Super App",
         "role": "Founding Frontend Engineer",
+        "screens": null,
         "slug": "canopy-super-app",
         "sortOrder": 1,
         "tags": [
@@ -346,6 +376,7 @@
         },
         "name": "StocksToTrade",
         "role": "Lead Full-Stack Engineer",
+        "screens": null,
         "slug": "stockstotrade",
         "sortOrder": 2,
         "tags": [
@@ -398,6 +429,7 @@
         "metric": null,
         "name": "Headless WordPress Architect AI Skill ",
         "role": "Author",
+        "screens": null,
         "slug": "headless-wordpress-architect",
         "sortOrder": 3,
         "tags": [
@@ -453,6 +485,7 @@
         },
         "name": "Timothy Sykes",
         "role": "Lead Full-Stack Engineer",
+        "screens": null,
         "slug": "timothy-sykes",
         "sortOrder": 4,
         "tags": [
@@ -501,6 +534,7 @@
         "metric": null,
         "name": "Pulseara",
         "role": "Frontend Engineer (Contract)",
+        "screens": null,
         "slug": "pulseara",
         "sortOrder": 5,
         "tags": [
@@ -653,7 +687,7 @@
     {
       "_id": "project-stt-ts-design-engineering",
       "_type": "project",
-      "_updatedAt": "2026-12-14T18:45:13Z",
+      "_updatedAt": "2026-12-14T18:57:46Z",
       "cardDescription": "Product engineering that absorbed design engineering: I design and build every new feature, standardized our color tokens, shipped the dark theme, and version-controlled the design workflow.",
       "cardImageUrl": "/images/stt-ts-design-engineering-card.webp",
       "category": "Fintech",
@@ -679,14 +713,43 @@
       },
       "name": "StocksToTrade & Timothy Sykes Design Engineering",
       "role": "Design Engineer",
+      "screens": [
+        {
+          "alt": "Markets hub mockup: index strip, market pulse, sector performance, breadth, movers, rare moves and earnings.",
+          "caption": "Markets hub",
+          "height": 1042,
+          "url": "/images/stt-ts-design-engineering-markets.webp",
+          "width": 2000
+        },
+        {
+          "alt": "AI Scout mockup in the dark theme: welcome prompts, answer cards, relative performance and impact indicators.",
+          "caption": "AI Scout, dark theme",
+          "height": 1042,
+          "url": "/images/stt-ts-design-engineering-ai-scout.webp",
+          "width": 2000
+        },
+        {
+          "alt": "NVDA quote page mockup: key stats, chart, analyst ratings, peers and trader perspective.",
+          "caption": "Quote page",
+          "height": 1042,
+          "url": "/images/stt-ts-design-engineering-quote.webp",
+          "width": 2000
+        },
+        {
+          "alt": "Design tokens sheet: Open Sauce Sans type scale, brand and slate colors, market semantics, light and dark surfaces, radius and spacing.",
+          "caption": "Design tokens",
+          "height": 1042,
+          "url": "/images/stt-ts-design-engineering-design-tokens.webp",
+          "width": 2000
+        }
+      ],
       "slug": "stt-ts-design-engineering",
       "sortOrder": 0,
       "tags": [
         "Design Systems",
-        "Design Tokens",
         "Figma",
         "Generative AI",
-        "Dark Theme"
+        "Claude"
       ],
       "tasks": [
         "Standardized color tokens into primitive, semantic, and feature layers",
@@ -737,6 +800,7 @@
       },
       "name": "Canopy Super App",
       "role": "Founding Frontend Engineer",
+      "screens": null,
       "slug": "canopy-super-app",
       "sortOrder": 1,
       "tags": [
@@ -789,6 +853,7 @@
       },
       "name": "StocksToTrade",
       "role": "Lead Full-Stack Engineer",
+      "screens": null,
       "slug": "stockstotrade",
       "sortOrder": 2,
       "tags": [
@@ -841,6 +906,7 @@
       "metric": null,
       "name": "Headless WordPress Architect AI Skill ",
       "role": "Author",
+      "screens": null,
       "slug": "headless-wordpress-architect",
       "sortOrder": 3,
       "tags": [
@@ -896,6 +962,7 @@
       },
       "name": "Timothy Sykes",
       "role": "Lead Full-Stack Engineer",
+      "screens": null,
       "slug": "timothy-sykes",
       "sortOrder": 4,
       "tags": [
@@ -950,6 +1017,7 @@
       },
       "name": null,
       "role": null,
+      "screens": null,
       "slug": "content-automation-ai",
       "sortOrder": 5,
       "tags": [
@@ -996,6 +1064,7 @@
       "metric": null,
       "name": "Pulseara",
       "role": "Frontend Engineer (Contract)",
+      "screens": null,
       "slug": "pulseara",
       "sortOrder": 5,
       "tags": [
@@ -1051,6 +1120,7 @@
       },
       "name": null,
       "role": null,
+      "screens": null,
       "slug": "website-performance",
       "sortOrder": 6,
       "tags": [

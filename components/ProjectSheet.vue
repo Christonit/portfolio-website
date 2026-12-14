@@ -94,6 +94,8 @@ function onPanelAnimationEnd(event: AnimationEvent) {
 // would blow past the board the sheet is stacked on.
 function onKeydown(event: KeyboardEvent) {
   if (event.key !== "Escape" || props.closing) return;
+  // A lightbox inside the dossier owns Escape while it is open.
+  if (document.querySelector("[data-project-lightbox]")) return;
   event.preventDefault();
   event.stopPropagation();
   emit("close");

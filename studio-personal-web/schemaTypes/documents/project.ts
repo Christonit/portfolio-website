@@ -120,6 +120,12 @@ export const project = defineType({
       description: 'Outbound references listed on the dossier, e.g. a CoinGecko or press page.',
     }),
     defineField({
+      name: 'screens',
+      type: 'array',
+      of: [defineArrayMember({type: 'projectScreen'})],
+      description: 'Mockups shown below the dossier. Each opens in a lightbox.',
+    }),
+    defineField({
       name: 'metric',
       type: 'projectMetric',
     }),
