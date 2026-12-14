@@ -12,6 +12,8 @@ const props = defineProps<{ screens: ProjectScreen[]; name: string }>();
 const openIndex = ref<number | null>(null);
 const closeButton = ref<HTMLButtonElement | null>(null);
 const thumbs = ref<HTMLButtonElement[]>([]);
+const stage = ref<HTMLElement | null>(null);
+const { reset: resetZoom } = usePinchZoom(stage, { target: "img" });
 let returnFocusTo: HTMLElement | null = null;
 
 const total = computed(() => props.screens.length);
@@ -70,6 +72,7 @@ function onKeydown(event: KeyboardEvent) {
 }
 
 watch(openIndex, async (value, previous) => {
+  resetZoom();
   if (value !== null && previous === null) {
     await nextTick();
     closeButton.value?.focus();
@@ -191,7 +194,7 @@ onBeforeUnmount(() =>
           </button>
         </div>
       </div>
-      <div class="project-lightbox__stage" @click.self="close">
+      <div ref="stage" class="project-lightbox__stage" @click.self="close">
         <img
           :key="current.url"
           :src="current.url"
@@ -304,6 +307,8 @@ onBeforeUnmount(() =>
 }
 
 .project-lightbox__stage {
+  overflow: hidden;
+  touch-action: none;
   display: flex;
   min-height: 0;
   flex: 1;
@@ -316,6 +321,8 @@ onBeforeUnmount(() =>
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 @keyframes lightbox-in {

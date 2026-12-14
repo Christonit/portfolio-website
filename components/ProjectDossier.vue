@@ -25,6 +25,10 @@ const videoFailed = ref(false);
 const needsGesture = ref(false);
 const activeIndex = ref(0);
 const demoVideo = ref<HTMLVideoElement | null>(null);
+const gestureStage = ref<HTMLElement | null>(null);
+const { reset: resetVideoZoom } = usePinchZoom(gestureStage, {
+  target: ".project-demo-video",
+});
 const clientReady = ref(false);
 
 const hasVideo = computed(
@@ -77,6 +81,7 @@ const dossierBeats = computed(() =>
 const links = computed(() => props.project.links ?? []);
 
 function resetForProject() {
+  resetVideoZoom?.();
   frames.value = buildProjectGallery(
     props.project.slug,
     props.project.name,
@@ -239,6 +244,7 @@ onBeforeUnmount(() => {
       :aria-label="hasVideo ? 'Project demo video' : 'Project image gallery'"
     >
       <div
+        ref="gestureStage"
         class="project-gallery-stage relative bg-black"
         :class="
           hasVideo
@@ -528,6 +534,8 @@ onBeforeUnmount(() => {
    container (`.project-sheet__body`), which is the same measure as the band. */
 .project-gallery-stage--images,
 .project-gallery-stage--video {
+  /* One finger still scrolls the page; the two-finger pinch is ours. */
+  touch-action: pan-y;
   width: 100%;
   min-width: 100%;
 }
